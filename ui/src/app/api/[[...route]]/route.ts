@@ -1,20 +1,3 @@
-/**
- * Next.js App Router — All product API routes in one file
- * Place this file at: app/api/[[...route]]/route.ts
- *
- * Endpoints:
- *   POST /api/publish                   — create a product
- *   GET  /api/products                  — list all products
- *   POST /api/schedule                  — schedule a product
- *   POST /api/publish-schedule-products — flush scheduled → actual products
- *
- * Requires:
- *   npm install mongodb zod
- *
- * .env.local:
- *   MONGO_URI="mongodb+srv://..."
- */
-
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient, Db, Collection, ObjectId } from "mongodb";
 import { z } from "zod";

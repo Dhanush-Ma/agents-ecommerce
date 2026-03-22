@@ -77,10 +77,6 @@ export const publish = tool(
   },
 );
 
-// ---------------------------------------------------------------------------
-// scheduler — POST /api/schedule
-// ---------------------------------------------------------------------------
-
 export const scheduler = tool(
   async ({ product, publishAt }) => {
     const job = {
